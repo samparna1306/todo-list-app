@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>📝 My To-Do List</h1>
+
+        <button id="theme-btn">
+            🌙
+        </button>
+
+    </header>
+
+
+    <section class="input-section">
+
+        <input
+            type="text"
+            id="todo-input"
+            placeholder="Add a new task..."
+        >
+
+        <select id="priority">
+
+            <option value="High">High</option>
+
+            <option value="Medium" selected>Medium</option>
+
+            <option value="Low">Low</option>
+
+        </select>
+
+        <input
+            type="date"
+            id="due-date"
+        >
+
+        <button id="add-btn">
+
+            Add
+
+        </button>
+
+    </section>
+
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search task..."
+        >
+
+    </section>
+
+
+    <section class="filter-section">
+
+        <button class="filter active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter" data-filter="active">
+            Active
+        </button>
+
+        <button class="filter" data-filter="completed">
+            Completed
+        </button>
+
+    </section>
+
+
+    <section id="todo-list">
+
+    </section>
+
+
+    <section class="footer">
+
+        <p id="task-count">
+
+            0 Tasks Left
+
+        </p>
+
+        <button id="clear-completed">
+
+            Clear Completed
+
+        </button>
+
+    </section>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
